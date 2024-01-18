@@ -22,17 +22,6 @@ You have been assigned your own physical server, located in a fully functional b
 
 IPs were changed from the last time I did this, but they are listed in the [Network Assignments](https://github.com/dthomsen116/SYS-480/blob/main/NetworkAssignments.md) page. 
 
-## Screenshots:
-
-![image](https://github.com/dthomsen116/SYS-480/assets/71229951/d79a0ba6-8e11-49df-9c6a-bad33b5e6fb0)
-
-![image](https://github.com/dthomsen116/SYS-480/assets/71229951/e6e260f9-0b27-4559-8e87-94dec39b1790)
-
-![image](https://github.com/dthomsen116/SYS-480/assets/71229951/06d2646b-20ab-404a-b691-3dcc3171bb2e)
-
-![image](https://github.com/dthomsen116/SYS-480/assets/71229951/aedf433d-508b-4b32-8261-90dc2f547637)
-
-
 ## Troubles Encountered
 **List out any issues that were encountered while working on the assignment. **
 
