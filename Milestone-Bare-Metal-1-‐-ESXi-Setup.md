@@ -26,13 +26,19 @@ IPs were changed from the last time I did this, but they are listed in the [Netw
 
 1. From xubuntu-wan tracepath to champlain.edu with 4 hops, print out the IP address as well
 
-![image](https://github.com/dthomsen116/SYS-480/assets/71229951/78d5c6b6-48d5-41c6-875f-cf77de0818d8)
+![image](https://github.com/dthomsen116/SYS-480/assets/71229951/f6254903-4da8-4374-a751-1e6ad91d36cc)
 
 2. Create a named admin user on xubuntu box
 
 ![image](https://github.com/dthomsen116/SYS-480/assets/71229951/13939687-07f0-4f40-97c8-2e71c5980c88)
 
-3. 
+3. 10.0.17.100 IP 
+
+![image](https://github.com/dthomsen116/SYS-480/assets/71229951/8867ea65-5b7a-495f-a680-80839e2d4bf8)
+
+4. Curl champlain.edu
+
+![image](https://github.com/dthomsen116/SYS-480/assets/71229951/bc17d72e-1473-4444-bbee-36422c458a88)
 
 ## Troubles Encountered
 **List out any issues that were encountered while working on the assignment. **
