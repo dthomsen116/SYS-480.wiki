@@ -43,7 +43,7 @@ IPs were changed from the last time I did this, but they are listed in the [Netw
 ## Troubles Encountered
 **List out any issues that were encountered while working on the assignment. **
 
-N/A
+A couple small networking issues such as mixing up networks but nothing major. 
 
 ## Further Questions
 **List out any questions that arose while working on the assignment.**
