@@ -4,8 +4,8 @@ Welcome to the SYS-480 wiki!
 | Date | Assignment |  Tech Journal
 | ------------- | ------------- |  ------------- |
 | 1/17 | **Milestone Bare Metal 1 - ESXi Setup** | [TJ]() |
-| / | **Milestone 2 AD** | | [TJ]() |
-| / | **** |  | [TJ]() |
+| 2/9 | **Milestone 2 AD** | | [TJ]() |
+| 2/9 | **Milestone 3 Vcenter** |  | [TJ]() |
 | / | **** |  | [TJ]() |
 | / | **** |  | [TJ]() |
 | / | **** |  | [TJ]() |
