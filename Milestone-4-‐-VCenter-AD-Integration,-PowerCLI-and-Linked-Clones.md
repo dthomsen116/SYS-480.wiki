@@ -52,11 +52,40 @@ In this milestone we are going to begin using an Active Directory login to vcent
 
 ### **Milestone 4.2: Powershell, PowerCLI, and Our First Clone**
 
-1. **Follow Xubuntu Dependencies for PowerCLI and Ansible on xubuntu-wan**
-    - Refer to this link.
+#### LINKS: 
+>> [Devin Video](https://drive.google.com/file/d/1liFbFGyNPJQTLrEnuhfQrf_aDJTpmwCa/view?usp=sharing)
+>> [Devin Git](https://greenmountaincyber.com/docs/topics/vmware/powercli/xubuntu-dependencies)
+>> []()
+>> []()
+>> []()
+
+
+1. **Install Ansible and PS dependencies**
+    > ![image](https://github.com/dthomsen116/SYS-480/assets/71229951/9b6a2448-bc18-4427-b34c-d395e15c6f52)
 
 2. **Use PowerCLI to Clone DC1 and Create a Server2019 Base VM**
-    - See this guide.
+    **Create all the variables:**
+    > ![image](https://github.com/dthomsen116/SYS-480/assets/71229951/968c233a-a790-48b8-86d0-f4ad7e4b0a25)
+
+3. **Clone Xubuntu and Pfsense as well**
+    > ![image](https://github.com/dthomsen116/SYS-480/assets/71229951/fddf5825-5037-441f-a55a-d48fa899fc7b)
+
+    > ![image](https://github.com/dthomsen116/SYS-480/assets/71229951/4f1bcc69-8390-4044-8b58-3ffcebabc8a7)
+    
+    > Files linked [HERE](https://github.com/dthomsen116/SYS-480/tree/main/Scripts)
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
 
 3. **Repeat Steps Used for DC1 to Create Vyos and Xubuntu Base VMs**
 
