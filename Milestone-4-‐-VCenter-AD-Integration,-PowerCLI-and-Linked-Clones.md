@@ -73,33 +73,22 @@ In this milestone we are going to begin using an Active Directory login to vcent
     > ![image](https://github.com/dthomsen116/SYS-480/assets/71229951/4f1bcc69-8390-4044-8b58-3ffcebabc8a7)
     
     > Files linked [HERE](https://github.com/dthomsen116/SYS-480/tree/main/Scripts)
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
 
-3. **Repeat Steps Used for DC1 to Create Vyos and Xubuntu Base VMs**
+
 
 ### **Milestone 4.3: Ubuntu Server Base VM and Linked Clone**
 
 1. **Create an Ubuntu 22.04.1 VM**
-    - Follow instructions at this link.
+    
+    > ![image](https://github.com/dthomsen116/SYS-480/assets/71229951/b5a0e74f-bfe5-405a-81b0-05ce3b3991aa)
+    > Sysprep is found [HERE](https://greenmountaincyber.com/docs/topics/vmware/base-vms/ubuntu-server/)
 
 2. **Use PowerCLI to Make an Ubuntu Linked Clone**
+    > ![image](https://github.com/dthomsen116/SYS-480/assets/71229951/8390dea4-7dda-492b-ab1c-cb634783ff59)
 
-### **Milestone Overview and Proof**
+    > ![image](https://github.com/dthomsen116/SYS-480/assets/71229951/8c2b5a63-3545-4bb1-a20a-b2678f3167ce)
 
-- Summarize the main findings of each milestone.
-- Record any necessary proof videos.
+    > ![image](https://github.com/dthomsen116/SYS-480/assets/71229951/b2e236bd-a727-4044-9372-aa0fe293d1d9)
 
 ## Additional Notes
 **Include any additional notes or observations made while working on the assignment.**
