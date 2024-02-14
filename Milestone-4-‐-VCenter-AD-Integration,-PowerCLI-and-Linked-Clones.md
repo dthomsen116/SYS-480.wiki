@@ -81,6 +81,7 @@ In this milestone we are going to begin using an Active Directory login to vcent
 1. **Create an Ubuntu 22.04.1 VM**
     
     > ![image](https://github.com/dthomsen116/SYS-480/assets/71229951/b5a0e74f-bfe5-405a-81b0-05ce3b3991aa)
+    
     > Sysprep is found [HERE](https://greenmountaincyber.com/docs/topics/vmware/base-vms/ubuntu-server/)
 
 2. **Use PowerCLI to Make an Ubuntu Linked Clone**
