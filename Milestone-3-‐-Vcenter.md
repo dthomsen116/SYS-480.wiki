@@ -32,7 +32,7 @@
 ## Troubles Encountered
 **List out any issues that were encountered while working on the assignment.**
 
-N/A
+Couldn't join domain due to time discrepancies. Edited NTP server and  
 
 ## Further Questions
 **List out any questions that arose while working on the assignment.**
