@@ -1,4 +1,6 @@
-Welcome to the SYS-480 wiki!
+<div align="center">
+
+# Welcome to the SYS-480 wiki!
 
 # Directory
 | Date | Assignment |  Tech Journal
@@ -12,5 +14,5 @@ Welcome to the SYS-480 wiki!
 | / | **** | [TJ]() |
 | / | **** | [TJ]() |
 
-
+</div>
 
