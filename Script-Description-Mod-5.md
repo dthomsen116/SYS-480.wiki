@@ -41,8 +41,7 @@ Certainly! Here's the same information formatted within a markdown code block:
 - Prompts the user to select a datastore from a list.
 - Returns the selected datastore.
 
-![image](https://github.com/dthomsen116/SYS-480/assets/71229951/a56ac2b3-ed9d-49b0-af34-4aef2be49538)
-> Have to fix the capacity but will be appended
+![image](https://github.com/dthomsen116/SYS-480/assets/71229951/5a5685a6-69f5-4230-974d-0447d5a62a66)
 
 ## 8. `Select-Snapshot()`
 - Prompts the user to select a snapshot from a list associated with a selected virtual machine.
