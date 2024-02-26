@@ -46,11 +46,14 @@ $envPSModulePath = $envPSModulePath = '<DIRECTORY TO WORKING ENV>'
 
 ### 4. Begin creation of a Script and a Driver File:
 
-Script Description: [HERE](https://github.com/dthomsen116/SYS-480/wiki/Script-Description-Mod-5)
-Script Link [HERE](https://github.com/dthomsen116/SYS-480/blob/main/Scripts/modules/480-utils/480-utils.psm1)
+## **Script Description:** [HERE](https://github.com/dthomsen116/SYS-480/wiki/Script-Description-Mod-5)
 
-Driver Description: [HERE](https://github.com/dthomsen116/SYS-480/wiki/Driver-File-Description)
-Driver Link: [HERE](https://github.com/dthomsen116/SYS-480/blob/main/480driver.ps1)
+## **Script Link:** [HERE](https://github.com/dthomsen116/SYS-480/blob/main/Scripts/modules/480-utils/480-utils.psm1)
+
+## **Driver Description:** [HERE](https://github.com/dthomsen116/SYS-480/wiki/Driver-File-Description)
+
+## **Driver Link:** [HERE](https://github.com/dthomsen116/SYS-480/blob/main/480driver.ps1)
+
 
 ## Additional Notes
 **Include any additional notes or observations made while working on the assignment.**
