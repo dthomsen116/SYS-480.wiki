@@ -9,7 +9,7 @@
 | 2/9 | **Milestone 2 AD** | [TJ](https://github.com/dthomsen116/SYS-480/wiki/Milestone-2-%E2%80%90-AD) |
 | 2/9 | **Milestone 3 Vcenter** |  [TJ](https://github.com/dthomsen116/SYS-480/wiki/Milestone-3-%E2%80%90-Vcenter) |
 | 2/14 | **Milestone 4 - VCenter AD Integration, PowerCLI and Linked Clones** |  [TJ](https://github.com/dthomsen116/SYS-480/wiki/Milestone-4-%E2%80%90-VCenter-AD-Integration,-PowerCLI-and-Linked-Clones) |
-| / | **Milestone 5 ‐ 480‐utils.psm1** | [TJ](https://github.com/dthomsen116/SYS-480/wiki/Milestone-5-%E2%80%90-480%E2%80%90utils.psm1) |
+| 2/25 | **Milestone 5 ‐ 480‐utils.psm1** | [TJ](https://github.com/dthomsen116/SYS-480/wiki/Milestone-5-%E2%80%90-480%E2%80%90utils.psm1) |
 | / | **** | [TJ]() |
 | / | **** | [TJ]() |
 | / | **** | [TJ]() |
