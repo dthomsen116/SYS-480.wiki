@@ -18,8 +18,11 @@
 > ![image](https://github.com/dthomsen116/SYS-480/assets/71229951/ea9697ee-b841-4960-aa20-cfd85865eb95)
 2. Run the installer on xubuntu-wan
 > ![image](https://github.com/dthomsen116/SYS-480/assets/71229951/7c0de471-abb6-45de-823d-cbd9e2e537c1)
-
 > Right click and mount and install 
+
+![image](https://github.com/dthomsen116/SYS-480/assets/71229951/0b60add8-10e3-4242-981c-48cd3a6c1049)
+
+
 3. Create a datacenter called 480-yourname
 > ![image](https://github.com/dthomsen116/SYS-480/assets/71229951/f9998a52-a59b-4ad1-9c1d-fa128f4737a8)
 4. Add your superX esxi system to your datacenter as a host
