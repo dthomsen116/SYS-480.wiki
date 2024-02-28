@@ -24,17 +24,25 @@ Milestone 1 should be completed, we are going to augment our architecture furthe
 >- Enter Audit Mode using CTRL+SHIFT+F3
 >- Open PowerShell and run 'sconfig'
 >- Configure Windows updates, timezone, and install all updates
+![image](https://github.com/dthomsen116/SYS-480/assets/71229951/ffd40133-65e0-43c7-b731-25a34785f920)
+
+> Shift+F3 on this screen to enter Audit mode
+
 #### b. Install VMware tools
 >- Right-click in host console, guest OS - install VMware tools
 #### c. Download and customize Sysprep script
 >- Use wget to download the script
 >- Edit the script, uncomment lines for creating the deployer user
 >- Unblock the file and change execution policy
-#### d. Run Sysprep script
+#### d. Run [Sysprep](https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/windows/windows-prep.ps1) script
 >- Reboot after script completion
 >- Manually run sysprep command mentioned in the script
 #### e. Snapshot and finalize
 >- Shut down VM, remove CD/ISO, and take a snapshot named 'Base'
+
+![image](https://github.com/dthomsen116/SYS-480/assets/71229951/6afb0cc6-0f14-4e38-80d3-c7e216c4bdbb)
+
+
 
 ### 2. Configuring Active Directory (AD) Remotely:
 #### a. Start the VM from the 'Base' snapshot
@@ -47,17 +55,50 @@ Milestone 1 should be completed, we are going to augment our architecture furthe
 
 ### 3. PowerShell Commands for AD Setup:
 #### a. Install Active Directory Domain Services (ADDS)
+```bash
+Install-WindowsFeature -Name AD-Domain-Services -IncludeManagementTools
+```
 #### b. Install DNS
+```bash
+Install-WindowsFeature -Name DNS -IncludeManagementTools
+```
 #### c. Create A and PTR entries for:
 >- vcenter.yourname.local at 10.0.17.3
 >- 480-fw at 10.0.17.2
 >- xubuntu-wan at 10.0.17.100
 >- dc1 (PTR only) at 10.0.17.4
+
+```bash
+Add-DnsServerResourceRecordA -Name [HostName] -ZoneName david.local -IPv4Address [IP]
+```
+
 #### d. Enable Remote Desktop via PowerShell
+
+```bash
+Enable-NetFirewallRule -DisplayGroup "Remote Desktop"
+```
+
 #### e. Install DHCP services
 >- Create a DHCP scope from 10.0.17.101-150
 >- Router: 10.0.17.2, DNS server: 10.0.17.4
+
+```bash
+Install-WindowsFeature -Name DHCP -IncludeManagementTools
+Add-DhcpServerInDC
+Add-DhcpServerv4Scope -StartRange 10.0.17.150 -EndRange 10.0.17.200 -SubnetMask 255.255.255.0 -Router 10.0.17.2 -DnsServer 10.0.17.4
+```
+
 #### f. Create a named domain admin (yourname-adm.yourlastname.local)
+```bash
+# Replace the placeholders with actual values
+
+
+# Create a new user
+New-AdUser -SamAccountName [Username] -UserPrincipalName "[UserName-adm]@y[Domain].local" -Name "David" -GivenName "David" -Surname "adm" -Enabled $true -AccountPassword [Password]
+
+# Add the user to the Domain Admins group
+Add-AdGroupMember -Identity "Domain Admins" -Members [UserName-adm]
+```
 
 ## Additional Notes
 **Include any additional notes or observations made while working on the assignment.**
