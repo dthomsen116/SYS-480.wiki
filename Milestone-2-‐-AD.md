@@ -90,9 +90,6 @@ Add-DhcpServerv4Scope -StartRange 10.0.17.150 -EndRange 10.0.17.200 -SubnetMask 
 
 #### f. Create a named domain admin (yourname-adm.yourlastname.local)
 ```bash
-# Replace the placeholders with actual values
-
-
 # Create a new user
 New-AdUser -SamAccountName [Username] -UserPrincipalName "[UserName-adm]@y[Domain].local" -Name "David" -GivenName "David" -Surname "adm" -Enabled $true -AccountPassword [Password]
 
