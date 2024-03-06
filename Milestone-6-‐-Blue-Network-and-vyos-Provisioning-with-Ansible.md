@@ -126,6 +126,9 @@ function changeNetwork(){
 }  
 ```
 
+Installing ansible and Pinging (already installed ansible dependencies in prior milestone)
+
+![image](https://github.com/dthomsen116/SYS-480/assets/71229951/f5fff2f2-ff27-4fb6-aa64-fb497f494f79)
 
 
 
