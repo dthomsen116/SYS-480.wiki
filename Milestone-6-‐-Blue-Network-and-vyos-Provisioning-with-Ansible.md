@@ -11,10 +11,15 @@
 ## Stated Goal of the Assignment
 **What is the goal of the assignment?**
 
+The intersection between Virtual Machine Automation and Physical Networking is interesting.  How do you provision a system that is meant to be on another network?  We will use a combination of PowerCLI to control the network the virtual machines are on and Ansible to adjust the actual virtual machine OS settings.  Automating the vyos router is not an easy task to start with but it is the logical one before we configure the Blue network
+
 ## Steps from the process
+
 **Walkthrough the process of the lab**
 
-1) Create more functionality for the script:
+## Link to Files: [HERE](https://github.com/dthomsen116/SYS-480/tree/main/Scripts/modules/Scripts/Vyos)
+
+### 1) Create more functionality for the script:
 
 > - Gather Network Information
 
@@ -66,7 +71,7 @@ function New-Network(){
 
 ![image](https://github.com/dthomsen116/SYS-480/assets/71229951/28167043-e264-4902-a7bf-831f2dfae73a)
 
-### Powerstate Function (already had but necessary for deliverables)
+### 3) Powerstate Function (already had but necessary for deliverables)
 
 ```
 function editPower(){
@@ -99,7 +104,7 @@ function editPower(){
 }
 ```
 
-# Create a funtion to change the network adapter in a VM (done as extra credit last milestone)
+### 4) Create a funtion to change the network adapter in a VM (done as extra credit last milestone)
 ```bash
 function changeNetwork(){
     $vm = Select-VM
@@ -126,11 +131,20 @@ function changeNetwork(){
 }  
 ```
 
-Installing ansible and Pinging (already installed ansible dependencies in prior milestone)
+### 5) Installing ansible and Pinging (already installed ansible dependencies in prior milestone)
 
 ![image](https://github.com/dthomsen116/SYS-480/assets/71229951/f5fff2f2-ff27-4fb6-aa64-fb497f494f79)
 
+### 6) Successful VYOS Config With Ansible
+![image](https://github.com/dthomsen116/SYS-480/assets/71229951/25692a52-7132-4069-b0a1-279ef1622341)
 
+### NetworkInfo Before and After Ansible
+
+![image](https://github.com/dthomsen116/SYS-480/assets/71229951/0214c0c9-9567-453b-9ee5-3a863a21d3dd)
+
+![image](https://github.com/dthomsen116/SYS-480/assets/71229951/c7e67509-d554-4c09-aeee-f3fffa83c477)
+
+![image](https://github.com/dthomsen116/SYS-480/assets/71229951/2d39f563-b6fd-41a7-8cce-ec65e5154298)
 
 
 ## Additional Notes
