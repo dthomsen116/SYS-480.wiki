@@ -27,7 +27,7 @@ Research and find installation documentation for that SIEM, please consider:
 
 |**SIEM**|**OS**|**BLUE NET**|
 |---|---|---|
-|[Wazuh](https://wazuh.com/)| VYOS | BlueFW-01|
+|[Wazuh](https://wazuh.com/)| Recommended for CentOS| BlueFW-01|
 
 
 ### **List/link the install guide(s) that you will use**
