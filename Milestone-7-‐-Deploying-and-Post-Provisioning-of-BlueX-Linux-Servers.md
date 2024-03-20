@@ -79,7 +79,14 @@ Run it!
 
 ![image](https://github.com/dthomsen116/SYS-480/assets/71229951/33785de4-d7cb-41ff-ac73-9ba7924a632a)
 
-4. Check the 
+Create Rocky Images and Check IPs
+
+![image](https://github.com/dthomsen116/SYS-480/assets/71229951/a21616a2-0774-4f2c-b1dc-48ab97ba60ec)
+
+
+![image](https://github.com/dthomsen116/SYS-480/assets/71229951/f903b2fd-d203-4ec9-959d-6d03f5aacd2b)
+
+
 
 
 
