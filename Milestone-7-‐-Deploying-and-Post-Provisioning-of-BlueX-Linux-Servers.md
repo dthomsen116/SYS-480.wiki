@@ -87,19 +87,26 @@ Create Rocky Images and Check IPs
 ![image](https://github.com/dthomsen116/SYS-480/assets/71229951/f903b2fd-d203-4ec9-959d-6d03f5aacd2b)
 
 
+## Ansible Script Descriptions
 
+[Rocky-conf.yaml](https://github.com/dthomsen116/SYS-480/wiki/Milestone-7-Scripts-Description)
 
+[Ubu-Conf.yaml](https://github.com/dthomsen116/SYS-480/wiki/Milestone-7-Ubuntu-Script)
 
+Both of these scripts are very similar but with some slight changes mainly in the Ubu-Conf
 
+ - Uses Netplan template seen below
+
+![image](https://github.com/dthomsen116/SYS-480/assets/71229951/224d086a-9782-42a2-a92f-e153a64562ca)
 
 ## Additional Notes
 **Include any additional notes or observations made while working on the assignment.**
-
+N/A. Went pretty smooth.
 
 ## Troubles Encountered
 **List out any issues that were encountered while working on the assignment.**
 
-N/A
+Other than basic troubleshooting between the networks and ansible script, there were no huge issues other than the task listed that I required Cole's help with. For some reason the way I was trying to manage the paths and the config files were not working due to a different method I used. 
 
 ## Further Questions
 **List out any questions that arose while working on the assignment.**
