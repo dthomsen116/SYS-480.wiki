@@ -5,8 +5,9 @@
 ## Intro Variables and Hosts
 
 ```yaml
-- name: Rocky Config
-  hosts: rocky
+---
+- name: Ubuntu Config
+  hosts: ubuntu
   vars_prompt:
     - name: sudo_password
       prompt: "Enter sudo password for {{ ansible_user }}:"
@@ -15,7 +16,6 @@
     ssh_dir: "/home/{{ ansible_user }}/.ssh"
     authorized_keys_file: "{{ ssh_dir }}/authorized_keys"
     sudoers_file: "/etc/sudoers.d/480"
-    sudoers_dropin_entry: "480"
     ansible_user: deployer
     ansible_become_pass: "{{ sudo_password }}"
 
@@ -99,32 +99,27 @@ The first part of this script sets variables for paths and users that will be ca
   become: yes
 ```
 
-## Run NMCLI in order to network the new machine
+## Instead of NMCLI, Using a template for Netplan then bounce the box. 
 
 ```yaml
 
-- name: run nmcli to change to static address
-  nmcli:
-    conn_name: "{{ device }}"
-    ip4: "{{ lan_ip }}/{{ prefix }}"
-    gw4: "{{ gateway }}"
-    state: present
-    type: ethernet
-    dns4:  
-      - "{{ dns }}"
-      - "{{ gateway }}"
-    method4: manual
-  become: yes
+#Help from CDB (github.com/cdbizzle) to correct the issues I was having with Pathing 
+    - name: Copy Netplan config file
+      become: yes
+      template:
+        src: /home/david/Documents/SYS-480/Scripts/modules/Scripts/Vyos/Inventory/00-installer-config.yaml.j2
+        dest: /etc/netplan/00-installer-config.yaml
+        mode: "0775"
+        owner: root
+        group: root
+      
 
-```
-
-## Bounce the box
-
-```yaml
-- name: bounce the box
-  shell: 'sleep 5 && shutdown -r now'
-  become: yes
-  async: 1
-  poll: 0
+    - name: Apply netplan configuration and reboot
+      become: yes
+      shell: |
+        sudo netplan apply
+        sudo reboot
+      async: 45
+      poll: 0
 ```
 
