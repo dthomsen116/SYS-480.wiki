@@ -1,6 +1,6 @@
 # Thomsen Tech Journal
 
-# Rocky-Conf.yaml(https://github.com/dthomsen116/SYS-480/blob/main/Scripts/modules/Scripts/Vyos/rocky-conf.yaml)
+# [Rocky-Conf.yaml](https://github.com/dthomsen116/SYS-480/blob/main/Scripts/modules/Scripts/Vyos/rocky-conf.yaml)
 
 ## Intro Variables and Hosts
 
