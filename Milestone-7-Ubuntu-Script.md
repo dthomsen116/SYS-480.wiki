@@ -99,11 +99,17 @@ The first part of this script sets variables for paths and users that will be ca
   become: yes
 ```
 
-## Instead of NMCLI, Using a template for Netplan then bounce the box. 
+## Instead of NMCLI, Using a template for Netplan then bounce the box. First must delete the old one and copy in the new one.  
 
 ```yaml
 
-#Help from CDB (github.com/cdbizzle) to correct the issues I was having with Pathing 
+    - name: Delete original Netplan config file
+      file:
+        path: /etc/netplan/00-installer-config.yaml
+        state: absent
+      become: yes
+
+#Help from CDB (github.com/cdbizzle) to correct this task and pathing issues I was having
     - name: Copy Netplan config file
       become: yes
       template:
