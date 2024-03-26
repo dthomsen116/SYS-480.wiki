@@ -11,8 +11,8 @@
 | 2/14 | **Milestone 4 - VCenter AD Integration, PowerCLI and Linked Clones** |  [TJ](https://github.com/dthomsen116/SYS-480/wiki/Milestone-4-%E2%80%90-VCenter-AD-Integration,-PowerCLI-and-Linked-Clones) |
 | 2/25 | **Milestone 5 ‐ 480‐utils.psm1** | [TJ](https://github.com/dthomsen116/SYS-480/wiki/Milestone-5-%E2%80%90-480%E2%80%90utils.psm1) |
 | 3/6 | **Milestone 6 - Blue Network and vyos Provisioning with Ansible** | [TJ](https://github.com/dthomsen116/SYS-480/wiki/Milestone-6-%E2%80%90-Blue-Network-and-vyos-Provisioning-with-Ansible) |
-| / | **** | [TJ]() |
-| / | **** | [TJ]() |
+| / | **Milestone 7 - Deploying and Post Provisioning of BlueX Linux Servers** | [TJ](https://github.com/dthomsen116/SYS-480/wiki/Milestone-7-%E2%80%90-Deploying-and-Post-Provisioning-of-BlueX-Linux-Servers) |
+| / | **480 Milestone 8 - Putting the Sec in DevSecOps** | [TJ]() |
 
 </div>
 
