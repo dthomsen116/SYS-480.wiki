@@ -11,8 +11,13 @@
 ## Stated Goal of the Assignment
 **What is the goal of the assignment?**
 
+
+
 ## Steps from the process
 **Walkthrough the process of the lab**
+- [Research Precursor](https://github.com/dthomsen116/SYS-480/wiki/Milestone-8-Precursor-%E2%80%90-SIEM-Research)
+
+
 
 ## Additional Notes
 **Include any additional notes or observations made while working on the assignment.**
