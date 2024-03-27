@@ -28,11 +28,15 @@ Use Ansible to install the SIEM of your choice on the BLUE1-LAN, examples might 
 **Walkthrough the process of the lab**
 - [Research Precursor](https://github.com/dthomsen116/SYS-480/wiki/Milestone-8-Precursor-%E2%80%90-SIEM-Research)
 
-### Step One: (Unnecessary but explained why) Create an AD and MGMT for the Blue Network
+### Step One: Run the [SIEM Provisioning Playbook](https://github.com/dthomsen116/SYS-480/blob/main/Scripts/modules/Scripts/Vyos/siem-prov.yaml)
 
-- Clone base Windows Server for Blue01
+![image](https://github.com/dthomsen116/SYS-480/assets/71229951/f722a8f5-0c5f-4966-93f3-8cae5703c276)
 
-- Ran into a DNS issue with Blue so the AD is necessary for DNS resolution at the 10.0.5.5 address
+### Step Two: At the same time, Run the [Agent Provisioning Playbook](https://github.com/dthomsen116/SYS-480/blob/main/Scripts/modules/Scripts/Vyos/Ubu-conf.yaml)
+
+### Step Three: Run the [Wazuh Installation Playbook](https://github.com/dthomsen116/SYS-480/blob/main/Scripts/modules/Scripts/Vyos/siem-conf.yaml)
+
+### Step Four: Run the [Agent Creation Playbook](https://github.com/dthomsen116/SYS-480/blob/main/Scripts/modules/Scripts/Vyos/agent-conf.yaml) 
 
 
 
@@ -46,6 +50,28 @@ Use Ansible to install the SIEM of your choice on the BLUE1-LAN, examples might 
 
 So many...
 
+### Ansible:
+- Common syntax issues as well as commands often not being properly run 
+> - This was mainly seen with firewall rules as well as starting/enabling the services.
+- Creation/Managing of multiple playbooks/inventory files
+- Hosts with DHCP addresses when rebooted would change IP and mess up agent configs or the main Wazuh Config
+
+![image](https://github.com/dthomsen116/SYS-480/assets/71229951/3c39fa8b-165e-4c03-a54f-79a1805390ca)
+> Have to navigate to .ssh/known_hosts and just nuke everything in the file and the issue resolves. It gets caught up on an old host assignment due to constant cloning and editing of machines
+
+
+### Hosts:
+- Blue Network
+> - Didnt have a DNS (that was being used to config most of the boxes) so I created a temporary AD that works as the 10.0.5.5 DNS to allow the Blue01 Network to reach the internet (using domain names)
+
+- Centos
+> - Old so its not ideal to interact with compared to the other OSs that were available.
+> - Wazuh states that Centos is the ideal system for the SIEM environment. 
+> - Changing the IP on Centos using Ansible is causing many headaches for several reasons. 
+> > a) The SIEM was being installed on Centos so if a reboot is necessary for the playbook/services to function, the VM would receive a new DHCP lease and change the address, causing more config issues within later playbooks
+> > b) Setting the static address on centos is done with file replacement, similar to VYOS. 
+> > c) When attempting this, many errors and issues arose across ansible, as well as the host itself.
+> To get around this I used Ubuntu (on accident but it worked) for the SIEM which seemed to be fine with a few minor tweaks
 
 
 ## Further Questions
