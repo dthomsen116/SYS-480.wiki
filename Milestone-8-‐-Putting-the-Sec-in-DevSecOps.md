@@ -34,7 +34,6 @@ Use Ansible to install the SIEM of your choice on the BLUE1-LAN, examples might 
 
 - Ran into a DNS issue with Blue so the AD is necessary for DNS resolution at the 10.0.5.5 address
 
-- MGMT box is not *necessary* but it confines all of the management of the Blue network to the network. This also allows me to ansible the indexer and dashboard. 
 
 
 
@@ -45,7 +44,9 @@ Use Ansible to install the SIEM of your choice on the BLUE1-LAN, examples might 
 ## Troubles Encountered
 **List out any issues that were encountered while working on the assignment.**
 
-N/A
+So many...
+
+
 
 ## Further Questions
 **List out any questions that arose while working on the assignment.**
