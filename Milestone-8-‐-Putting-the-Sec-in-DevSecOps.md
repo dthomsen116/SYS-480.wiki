@@ -63,6 +63,12 @@ Use Ansible to install the SIEM of your choice on the BLUE1-LAN, examples might 
 **Include any additional notes or observations made while working on the assignment.**
 
 
+### Troubleshooting Links
+
+- []()
+- []()
+- []()
+
 ## Troubles Encountered
 **List out any issues that were encountered while working on the assignment.**
 
