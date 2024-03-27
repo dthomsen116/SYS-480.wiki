@@ -34,9 +34,27 @@ Use Ansible to install the SIEM of your choice on the BLUE1-LAN, examples might 
 
 ### Step Two: At the same time, Run the [Agent Provisioning Playbook](https://github.com/dthomsen116/SYS-480/blob/main/Scripts/modules/Scripts/Vyos/Ubu-conf.yaml)
 
+![image](https://github.com/dthomsen116/SYS-480/assets/71229951/6862e51e-c6b0-43eb-ad9f-2bd97a1b1ea3)
+
+
 ### Step Three: Run the [Wazuh Installation Playbook](https://github.com/dthomsen116/SYS-480/blob/main/Scripts/modules/Scripts/Vyos/siem-conf.yaml)
 
+![image](https://github.com/dthomsen116/SYS-480/assets/71229951/dba1d582-3b33-4454-8089-b8ff76e32f05)
+
+
 ### Step Four: Run the [Agent Creation Playbook](https://github.com/dthomsen116/SYS-480/blob/main/Scripts/modules/Scripts/Vyos/agent-conf.yaml) 
+
+![image](https://github.com/dthomsen116/SYS-480/assets/71229951/4882a73e-0ba0-41b7-8afd-030ba6bf5b52)
+
+
+### Step Five: Login to Wazuh and check...
+
+![image](https://github.com/dthomsen116/SYS-480/assets/71229951/e3c6bc0a-41c7-4bfa-b3d1-6c798a96b28b)
+
+![image](https://github.com/dthomsen116/SYS-480/assets/71229951/6033d328-1ee4-4dae-bb8f-aba791ec793b)
+
+![image](https://github.com/dthomsen116/SYS-480/assets/71229951/b7f25f41-43c3-4dfb-9699-857b3fdef177)
+
 
 
 
