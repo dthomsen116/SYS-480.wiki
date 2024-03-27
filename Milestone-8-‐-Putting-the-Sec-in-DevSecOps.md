@@ -65,9 +65,14 @@ Use Ansible to install the SIEM of your choice on the BLUE1-LAN, examples might 
 
 ### Troubleshooting Links
 
-- []()
-- []()
-- []()
+- [wazuh install guide w ansible 1](https://documentation.wazuh.com/current/deployment-options/deploying-with-ansible/guide/install-ansible.html)
+- [wazuh github](https://github.com/wazuh/wazuh-ansible/tree/master/roles/wazuh/ansible-wazuh-manager)
+- [wazuh install guide w ansible 2](https://documentation.wazuh.com/current/deployment-options/deploying-with-ansible/index.html)
+- [wazuh install guide](https://wazuh.com/install/)
+- [Deployment on a single box](https://computingforgeeks.com/deploy-wazuh-on-linux-using-ansible/)
+- [Output Display for Password](https://stackoverflow.com/questions/42302522/ansible-how-to-get-output-to-display)
+- [Password Collection](https://www.reddit.com/r/Wazuh/comments/17owyt9/wazuh_user_and_password/)
+
 
 ## Troubles Encountered
 **List out any issues that were encountered while working on the assignment.**
