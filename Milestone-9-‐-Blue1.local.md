@@ -39,8 +39,13 @@ Create a new 480Utils Function to set a static IP configuration on the new Windo
 
 ![image](https://github.com/dthomsen116/SYS-480/assets/71229951/15653cc5-6b29-4b9d-9128-cba8c955f714)
 
+### Test
 
+![image](https://github.com/dthomsen116/SYS-480/assets/71229951/c1d7768d-fc52-45de-824c-a05b22eca8f2)
 
+![image](https://github.com/dthomsen116/SYS-480/assets/71229951/cba72bb6-1a36-4ea6-86bf-71d342383be6)
+
+![image](https://github.com/dthomsen116/SYS-480/assets/71229951/41ca9101-2d61-4e8e-bbaa-fad8d86d2871)
 
 
 
