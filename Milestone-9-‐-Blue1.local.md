@@ -35,6 +35,11 @@ Create a new 480Utils Function to set a static IP configuration on the new Windo
 
 - The OS is windows, not unix, unsure how I got or resolve this error
 
+-Worked alongside [Max B.](https://github.com/Berrym-tech) for a new solution:
+
+![image](https://github.com/dthomsen116/SYS-480/assets/71229951/15653cc5-6b29-4b9d-9128-cba8c955f714)
+
+
 
 
 
