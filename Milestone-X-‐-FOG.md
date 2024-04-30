@@ -72,6 +72,11 @@ Deploy
 ![image](https://github.com/dthomsen116/SYS-480/assets/71229951/16882078-8a93-47f6-ae30-d87a7fab996d)
 
 
+![image](https://github.com/dthomsen116/SYS-480/assets/71229951/0327e1c6-c985-4cb0-b469-830421e7ba2c)
+
+![image](https://github.com/dthomsen116/SYS-480/assets/71229951/45118399-5fde-42a0-a4be-117b3c157e51)
+
+![image](https://github.com/dthomsen116/SYS-480/assets/71229951/07a10ac4-11e2-4109-a07d-4fe990ff4f53)
 
 
 
@@ -99,11 +104,6 @@ Installing a DHCP server
 
 ![image](https://github.com/dthomsen116/SYS-480/assets/71229951/60b6e1c9-b735-4001-803a-a4c1c3dddb99)
 
-![image](https://github.com/dthomsen116/SYS-480/assets/71229951/0327e1c6-c985-4cb0-b469-830421e7ba2c)
-
-![image](https://github.com/dthomsen116/SYS-480/assets/71229951/45118399-5fde-42a0-a4be-117b3c157e51)
-
-![image](https://github.com/dthomsen116/SYS-480/assets/71229951/07a10ac4-11e2-4109-a07d-4fe990ff4f53)
 
 
 ## Further Questions
