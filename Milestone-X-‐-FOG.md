@@ -98,7 +98,6 @@ Trying to boot into PXE in VMs is kinda terrible
 
 Installing a DHCP server 
 
-![image](https://github.com/dthomsen116/SYS-480/assets/71229951/d324d619-f900-4001-aae2-c927d8ac1a16)
 
 ![image](https://github.com/dthomsen116/SYS-480/assets/71229951/7e62bd20-e763-4fea-9167-73b9a856f5b1)
 
