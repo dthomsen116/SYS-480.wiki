@@ -16,6 +16,9 @@ Install Fog and get it working
 ## Steps from the process
 **Walkthrough the process of the lab**
 
+## Shoutout to [Benji G.](https://github.com/LilPest0) for assistance troubleshooting
+
+
 ![image](https://github.com/dthomsen116/SYS-480/assets/71229951/6273c54b-50b0-4d75-b188-261256ebfd7f)
 
 Create the Fog VM from an Ubuntu Clone
