@@ -98,6 +98,9 @@ Installing a DHCP server
 
 ![image](https://github.com/dthomsen116/SYS-480/assets/71229951/45118399-5fde-42a0-a4be-117b3c157e51)
 
+![image](https://github.com/dthomsen116/SYS-480/assets/71229951/07a10ac4-11e2-4109-a07d-4fe990ff4f53)
+
+
 ## Further Questions
 **List out any questions that arose while working on the assignment.**
 
