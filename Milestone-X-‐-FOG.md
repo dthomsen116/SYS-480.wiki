@@ -11,6 +11,8 @@
 ## Stated Goal of the Assignment
 **What is the goal of the assignment?**
 
+Install Fog and get it working
+
 ## Steps from the process
 **Walkthrough the process of the lab**
 
